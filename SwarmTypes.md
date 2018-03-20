@@ -1,4 +1,4 @@
-# Why?
+# TheSwarm types
 In TheSwarm, the custom types are meant to be used in place of the prototypes provided by the Screeps API.  By using wrappers for the basic types, custom versions of each game object are made simple, and custom swarm types can be created for objects that don't have in game corollaries.  
 
 # SwarmType
